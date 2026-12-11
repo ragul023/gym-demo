@@ -1,0 +1,10 @@
+{
+  "name": "soma-club-gym-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SOMA CLUB — Editorial Gym & Fitness Center Frontend Demo inspired by Casa Momo",
+  "scripts": {
+    "start": "node serve.mjs"
+  }
+}
